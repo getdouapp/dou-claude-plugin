@@ -3,8 +3,18 @@
   "displayName": "Dou",
   "version": "0.1.0",
   "description": "Connect Claude to your Dou business: ask about revenue, bookings, clients and costs, and prepare bookings, services and client records for your review.",
-  "author": { "name": "Dou", "url": "https://getdou.app" },
+  "author": {
+    "name": "Dou",
+    "url": "https://getdou.app"
+  },
   "homepage": "https://getdou.app",
   "license": "MIT",
-  "keywords": ["bookings", "scheduling", "salon", "clients", "small-business"]
+  "keywords": [
+    "bookings",
+    "scheduling",
+    "salon",
+    "clients",
+    "small-business"
+  ],
+  "privacyPolicyUrl": "https://getdou.app/privacy"
 }
