@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dou": {
+      "type": "http",
+      "url": "https://pro.getdou.app/api/mcp"
+    }
+  }
+}
